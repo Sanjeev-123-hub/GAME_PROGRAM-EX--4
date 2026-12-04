@@ -47,6 +47,7 @@ When IsAiming = true, zoom the camera in (FOV) and slightly shift it over the sh
 
 
 
+
 ![rifle bluprint](https://github.com/user-attachments/assets/8bb07417-9197-4bb5-9f05-c200cbc77c67)
 
 ##  Result
