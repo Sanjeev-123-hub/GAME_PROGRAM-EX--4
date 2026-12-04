@@ -1,8 +1,8 @@
 # GAME_PROGRAM-EX--4
 
 # Attach Rifle with character mesh and implementation bullet spawn from Rifle
-## NAME : ABHEEK
-## REG NO: 212224100001
+## NAME : Sangeeth J
+## REG NO: 212225220089
 ## AIM
 To create an aiming system (attach and aim a rifle with a character) in Unreal Engine,you’re using a third-person character and a rifle skeletal mesh.
 
@@ -43,8 +43,8 @@ When IsAiming = true, zoom the camera in (FOV) and slightly shift it over the sh
 ```
 
 ## Output
-![rifle man](<img width="1395" height="1127" alt="WhatsApp Image 2026-12-04 at 1 58 48 PM" src="https://github.com/user-attachments/assets/b28bcd9d-0532-4ec2-bfe0-998705a1927f" />
-)
+<img width="1395" height="1127" alt="WhatsApp Image 2026-12-04 at 1 58 48 PM" src="https://github.com/user-attachments/assets/b28bcd9d-0532-4ec2-bfe0-998705a1927f" />
+
 
 
 ![rifle bluprint](https://github.com/user-attachments/assets/8bb07417-9197-4bb5-9f05-c200cbc77c67)
